@@ -6,7 +6,7 @@ Intro
 
 Payment Method Configuration
 ------------
-This settings are available for the **Checkout** and **Direct (Hosted)** Payment Methods as well.
+This settings are available for the **Checkout** Payment Method.
 
 * New Admin Configuration Settings
   * __Enable Recurring__
